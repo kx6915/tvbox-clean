@@ -1,10 +1,10 @@
 {
-  "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+  "spider": "https://cdn.jsdelivr.net/gh/qist/tvbox@master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
   "lives": [
     {
       "name": "tvbox-clean 直播",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/live.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/live.m3u",
       "epg": "https://live.fanmingming.com/e.xml",
       "logo": ""
     }
