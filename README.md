@@ -10,12 +10,16 @@
 
 ## 两个源（加一个合并配置）
 
+> **地址用 jsDelivr，不用 raw.githubusercontent.com。** 2026-12-06 实测：很多家庭宽带（包括电视）连不上 `raw.githubusercontent.com:443`，FongMi 会报“配置取得失败 Failed to connect to raw.githubusercontent.com”。下面所有地址都是 jsDelivr 镜像，内容和 GitHub 仓库里的一模一样。raw 原地址见每行括号里，仅作备用。
+
 | 文件 | 用途 | 地址 |
 | --- | --- | --- |
-| `output/vod.json` | 点播（TVBox 配置，点播专用） | `https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/vod.json` |
-| `output/fongmi.json` | 合并配置：同一份点播站 + 直播 | `https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/fongmi.json` |
-| `output/live.m3u` | 直播（M3U） | `https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/live.m3u` |
-| `output/live.txt` | 直播（TXT，同 M3U 内容） | `https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/live.txt` |
+| `output/vod.json` | 点播（TVBox 配置，点播专用） | `https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/vod.json` |
+| `output/fongmi.json` | 合并配置：同一份点播站 + 直播 | `https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/fongmi.json` |
+| `output/live.m3u` | 直播（M3U） | `https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/live.m3u` |
+| `output/live.txt` | 直播（TXT，同 M3U 内容） | `https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/live.txt` |
+
+raw 备用地址（把上面 `cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/` 换成 `raw.githubusercontent.com/kx6915/tvbox-clean/main/` 即可）。
 
 ## 能用在哪些播放器上
 
