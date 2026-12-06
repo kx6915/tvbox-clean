@@ -2,9 +2,12 @@
 """
 tvbox-clean aggregator — stdlib only, no third-party deps.
 
-Outputs (exactly two public sources, nothing else is a source):
-  output/vod.json   TVBox 点播配置 (JSON)
-  output/live.m3u   直播播放列表 (M3U, + output/live.txt 同内容 TXT 版)
+Outputs (two public sources, plus one combined config built from them):
+  output/vod.json     TVBox 点播配置 (JSON, lives 为空, 点播专用)
+  output/fongmi.json  合并配置: 同一份点播站 + lives 指向本仓库的 live.m3u
+                      (TVBox / FongMi 影视TV / 影视仓 / OK影视等 CatVod 系
+                      客户端通用, 一个地址同时解决点播和直播)
+  output/live.m3u     直播播放列表 (M3U, + output/live.txt 同内容 TXT 版)
   output/report.json  本次聚合报告 (counts, dropped reasons, per-source stats)
 
 Safety / cleanliness rules — the whole point of this repo:
@@ -389,6 +392,21 @@ def main() -> int:
 
     (out / "vod.json").write_text(
         json.dumps(vod, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    # Combined config for FongMi / TVBox / 影视仓 / OK影视 etc. (all read
+    # the same CatVod JSON format): same VOD sites, same spider, parses
+    # still empty, plus lives pointing at this repo's own live.m3u + EPG,
+    # so one URL covers both VOD and live. Built from the same data, no
+    # extra upstream source is introduced.
+    fongmi = dict(vod)
+    fongmi["lives"] = [{
+        "name": "tvbox-clean 直播",
+        "type": 0,
+        "url": "https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/live.m3u",
+        "epg": EPG_URL,
+        "logo": "",
+    }]
+    (out / "fongmi.json").write_text(
+        json.dumps(fongmi, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (out / "live.m3u").write_text(live_m3u, encoding="utf-8")
     (out / "live.txt").write_text(live_txt, encoding="utf-8")
     report = {
