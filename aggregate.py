@@ -65,11 +65,19 @@ LIVE_SOURCES = [
     ("iptv-org-cn",      "https://iptv-org.github.io/iptv/countries/cn.m3u", "m3u"),
 ]
 
+# NOTE (2026-12-06, verified on the user's TV): raw.githubusercontent.com
+# is unreachable from many home networks in China — FongMi reported
+# "Failed to connect to raw.githubusercontent.com/...:443" on config load.
+# All URLs the client itself has to fetch (config, spider jar, lives) go
+# through the jsDelivr CDN mirror instead (same bytes, verified md5).
+# The aggregator itself still fetches the upstream config via raw (the VM
+# can reach it); only the URLs embedded in the outputs use jsDelivr.
 VOD_SOURCE = "https://raw.githubusercontent.com/qist/tvbox/master/0821.json"
 VOD_SPIDER = (
-    "https://raw.githubusercontent.com/qist/tvbox/master/jar/fan.txt"
+    "https://cdn.jsdelivr.net/gh/qist/tvbox@master/jar/fan.txt"
     ";md5;8432d174d72d5b608ae1bcd16d966847"
 )
+JSD_LIVE_M3U = "https://cdn.jsdelivr.net/gh/kx6915/tvbox-clean@main/output/live.m3u"
 EPG_URL = "https://live.fanmingming.com/e.xml"
 
 # ---------------------------------------------------------------- blocklists
@@ -401,7 +409,7 @@ def main() -> int:
     fongmi["lives"] = [{
         "name": "tvbox-clean 直播",
         "type": 0,
-        "url": "https://raw.githubusercontent.com/kx6915/tvbox-clean/main/output/live.m3u",
+        "url": JSD_LIVE_M3U,
         "epg": EPG_URL,
         "logo": "",
     }]
