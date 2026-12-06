@@ -1,0 +1,55 @@
+{
+  "generated_at_utc": "2026-12-06T02:06:48.653217Z",
+  "vod": {
+    "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
+    "in_sites": 86,
+    "out_sites": 36,
+    "dropped": {
+      "not_searchable_vod": 6,
+      "blocked_name_category": 18,
+      "spider_remote_ext_js": 2,
+      "spider_remote_js": 24
+    }
+  },
+  "live": {
+    "sources": {
+      "fanmingming-ipv6": {
+        "url": "https://live.fanmingming.com/tv/m3u/ipv6.m3u",
+        "status": "ok",
+        "in": 82
+      },
+      "fanmingming-cn-ipv6": {
+        "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+        "status": "ok",
+        "in": 82
+      },
+      "zwc-alive": {
+        "url": "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u",
+        "status": "ok",
+        "in": 29
+      },
+      "ibert-fmml-ipv6": {
+        "url": "https://m3u.ibert.me/fmml_ipv6.m3u",
+        "status": "ok",
+        "in": 82
+      },
+      "iptv-org-cn": {
+        "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+        "status": "ok",
+        "in": 159
+      }
+    },
+    "in_channels": 434,
+    "out_channels": 214,
+    "dropped": {
+      "duplicate_channel": 168,
+      "not_a_stream_url": 11,
+      "blocked_name_or_group": 3,
+      "non_http_scheme": 6,
+      "blocked_proxy_host": 1,
+      "url_dead_head_check": 4,
+      "url_redirects_to_other_host": 27
+    }
+  },
+  "rules": "parses removed entirely; drpy/remote-JS sites removed; proxy/redirect hosts removed; ad/gambling/shopping/adult channels removed; duplicates removed; URLs HEAD-checked unless --no-check"
+}
