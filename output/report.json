@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T12:56:59.044807Z",
+  "generated_at_utc": "2026-12-06T21:39:24.533423Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
     "in_sites": 86,
@@ -26,7 +26,7 @@
       "zwc-alive": {
         "url": "https://raw.githubusercontent.com/zwc456baby/iptv_alive/master/live.m3u",
         "status": "ok",
-        "in": 29
+        "in": 30
       },
       "ibert-fmml-ipv6": {
         "url": "https://m3u.ibert.me/fmml_ipv6.m3u",
@@ -39,10 +39,10 @@
         "in": 159
       }
     },
-    "in_channels": 434,
+    "in_channels": 435,
     "out_channels": 214,
     "dropped": {
-      "duplicate_channel": 168,
+      "duplicate_channel": 169,
       "not_a_stream_url": 11,
       "blocked_name_or_group": 3,
       "non_http_scheme": 6,
