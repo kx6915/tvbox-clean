@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T21:39:24.533423Z",
+  "generated_at_utc": "2026-12-07T03:03:09.835375Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
     "in_sites": 86,
@@ -36,11 +36,11 @@
       "iptv-org-cn": {
         "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
         "status": "ok",
-        "in": 159
+        "in": 162
       }
     },
-    "in_channels": 435,
-    "out_channels": 214,
+    "in_channels": 438,
+    "out_channels": 217,
     "dropped": {
       "duplicate_channel": 169,
       "not_a_stream_url": 11,

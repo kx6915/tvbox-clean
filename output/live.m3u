@@ -229,6 +229,10 @@ http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-name="Dunhuang TV (1080p)" group-title="Undefined",Dunhuang TV (1080p)
 http://117.156.28.119/270000001111/1110000028/index.m3u8
+#EXTINF:-1 tvg-name="Fujian Children's Channel" group-title="Kids",Fujian Children's Channel
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
+#EXTINF:-1 tvg-name="Fujian Straits TV" group-title="Undefined",Fujian Straits TV
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-name="Golden Eagle Cartoon (576p)" group-title="Animation;Kids",Golden Eagle Cartoon (576p)
 http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 #EXTINF:-1 tvg-name="Guangdong Satellite TV" group-title="Undefined",Guangdong Satellite TV
@@ -359,6 +363,8 @@ https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 http://stream2.xiancity.cn/xatv3/playlist.m3u8
 #EXTINF:-1 tvg-name="Xi'an Silk Road Channel (404p) [Not 24/7]" group-title="Undefined",Xi'an Silk Road Channel (404p) [Not 24/7]
 http://stream2.xiancity.cn/xatv5/playlist.m3u8
+#EXTINF:-1 tvg-name="Xiamen Star TV China" group-title="Undefined",Xiamen Star TV China
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-name="Xinjiang TV 1" group-title="Undefined",Xinjiang TV 1
 https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 #EXTINF:-1 tvg-name="Xinjiang TV 2" group-title="Undefined",Xinjiang TV 2
