@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T14:47:18.495176Z",
+  "generated_at_utc": "2026-12-08T04:51:55.423734Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
     "in_sites": 86,
@@ -36,19 +36,19 @@
       "iptv-org-cn": {
         "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
         "status": "ok",
-        "in": 162
+        "in": 164
       }
     },
-    "in_channels": 438,
-    "out_channels": 217,
+    "in_channels": 440,
+    "out_channels": 216,
     "dropped": {
       "duplicate_channel": 169,
       "not_a_stream_url": 11,
       "blocked_name_or_group": 3,
       "non_http_scheme": 6,
       "blocked_proxy_host": 1,
-      "url_dead_head_check": 4,
-      "url_redirects_to_other_host": 27
+      "url_dead_head_check": 5,
+      "url_redirects_to_other_host": 29
     }
   },
   "rules": "parses removed entirely; drpy/remote-JS sites removed; proxy/redirect hosts removed; ad/gambling/shopping/adult channels removed; duplicates removed; URLs HEAD-checked unless --no-check"
