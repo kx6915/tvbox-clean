@@ -181,6 +181,8 @@ https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 http://ivi.bupt.edu.cn/hls/btv1.m3u8
 #EXTINF:-1 tvg-name="Bingtuan Satellite TV (540p) [Not 24/7]" group-title="Undefined",Bingtuan Satellite TV (540p) [Not 24/7]
 http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
+#EXTINF:-1 tvg-name="Bread TV (720p)" group-title="Undefined",Bread TV (720p)
+https://video.bread-tv.com:8091/hls-live24/online/index.m3u8
 #EXTINF:-1 tvg-name="BRTV Kaku Childrens Channel" group-title="Kids",BRTV Kaku Childrens Channel
 http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 #EXTINF:-1 tvg-name="CCTV+ 1 (600p) [Not 24/7]" group-title="News",CCTV+ 1 (600p) [Not 24/7]

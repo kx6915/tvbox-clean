@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T04:51:55.423734Z",
+  "generated_at_utc": "2026-12-08T17:47:59.569990Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
     "in_sites": 86,
@@ -40,14 +40,14 @@
       }
     },
     "in_channels": 440,
-    "out_channels": 216,
+    "out_channels": 217,
     "dropped": {
       "duplicate_channel": 169,
       "not_a_stream_url": 11,
       "blocked_name_or_group": 3,
       "non_http_scheme": 6,
       "blocked_proxy_host": 1,
-      "url_dead_head_check": 5,
+      "url_dead_head_check": 4,
       "url_redirects_to_other_host": 29
     }
   },
