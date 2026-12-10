@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-09T17:42:50.224864Z",
+  "generated_at_utc": "2026-12-10T07:25:17.078678Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
-    "in_sites": 86,
+    "in_sites": 79,
     "out_sites": 36,
     "dropped": {
       "not_searchable_vod": 6,
-      "blocked_name_category": 18,
+      "blocked_name_category": 15,
       "spider_remote_ext_js": 2,
-      "spider_remote_js": 24
+      "spider_remote_js": 20
     }
   },
   "live": {
