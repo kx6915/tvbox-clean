@@ -153,7 +153,7 @@ Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_u
 Movies,#genre#
 Harbin Movie Channel,https://stream.hrbtv.net/yspd/playlist.m3u8
 General,#genre#
-Hebei TV (2160p),https://event.pull.hebtv.com/live/live101.m3u8
+Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 News,#genre#
 Hebi News Channel (480p) [Not 24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 General,#genre#
