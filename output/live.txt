@@ -161,8 +161,6 @@ Heilongjiang TV (1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224
 Hezheng TV,http://117.156.28.119/270000001111/1110000149/index.m3u8
 Undefined,#genre#
 High Channel TV (1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
-General,#genre#
-Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 News,#genre#
 Hunan News Channel [Geo-blocked],http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 Legislative,#genre#
