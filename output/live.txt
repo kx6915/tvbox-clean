@@ -74,8 +74,6 @@ Baicheng TV [Geo-blocked],https://stream2.jlntv.cn/baicheng1/sd/live.m3u8
 Beijing Satellite TV [Not 24/7],http://ivi.bupt.edu.cn/hls/btv1.m3u8
 Undefined,#genre#
 Bingtuan Satellite TV (540p) [Not 24/7],http://112.25.48.68/live/program/live/btws/1300000/mnf.m3u8
-Kids,#genre#
-BRTV Kaku Childrens Channel,http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 News,#genre#
 CCTV+ 1 (600p) [Not 24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 CCTV+ 2 (600p) [Not 24/7],https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
@@ -90,6 +88,8 @@ CCTV-9 (576i),https://xykt-fix.github.io/Y77.m3u8
 Education,#genre#
 CETV-1 (576p),http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 CETV-2 (576p),http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+Documentary;Education,#genre#
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 General,#genre#
 Chaozhou Public Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 Movies,#genre#
@@ -138,6 +138,8 @@ Heilongjiang TV (1080p),http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224
 Hezheng TV,http://117.156.28.119/270000001111/1110000149/index.m3u8
 Undefined,#genre#
 High Channel TV (1080p),http://117.156.28.119/270000001111/1110000146/index.m3u8
+General,#genre#
+Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 News,#genre#
 Hunan News Channel [Geo-blocked],http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
 Legislative,#genre#
