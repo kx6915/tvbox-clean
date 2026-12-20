@@ -111,6 +111,8 @@ CCTV-9 (576i),https://xykt-fix.github.io/Y77.m3u8
 Education,#genre#
 CETV-1 (576p),http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 CETV-2 (576p),http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
+Documentary;Education,#genre#
+CETV-3,http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 General,#genre#
 Chaozhou Public Channel,http://113.64.146.48:1688/hls/4/index.m3u8
 Movies,#genre#
@@ -146,6 +148,7 @@ Animation;Kids,#genre#
 Golden Eagle Cartoon (576p),http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8
 General,#genre#
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 News,#genre#
 Harbin Comprehensive News Channel,https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 Movies,#genre#
