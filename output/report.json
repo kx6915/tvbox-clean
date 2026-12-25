@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T19:36:44.745575Z",
+  "generated_at_utc": "2026-12-25T23:44:24.444362Z",
   "vod": {
     "source": "https://raw.githubusercontent.com/qist/tvbox/master/0821.json",
     "in_sites": 77,
@@ -40,7 +40,7 @@
       }
     },
     "in_channels": 412,
-    "out_channels": 195,
+    "out_channels": 194,
     "dropped": {
       "duplicate_channel": 165,
       "not_a_stream_url": 10,
@@ -48,7 +48,7 @@
       "non_http_scheme": 6,
       "blocked_proxy_host": 1,
       "url_dead_head_check": 4,
-      "url_redirects_to_other_host": 28
+      "url_redirects_to_other_host": 29
     }
   },
   "rules": "parses removed entirely; drpy/remote-JS sites removed; proxy/redirect hosts removed; ad/gambling/shopping/adult channels removed; duplicates removed; URLs HEAD-checked unless --no-check"
